@@ -1,0 +1,21 @@
+{
+  "name": "sticksense-script-gen",
+  "version": "1.0.0",
+  "description": "Long-form YouTube writer's room for faceless history channels: proven ideas, title and thumbnail packaging before any script, 10-15 minute retention-first scripts, fact checks, upload sheets, 48-hour reviews and repackaging. Builds the video with Stick Animation Studio.",
+  "author": {
+    "name": "StickSense"
+  },
+  "homepage": "https://github.com/daboadvertising/StictSense-Script-Gen",
+  "keywords": [
+    "youtube",
+    "long-form",
+    "script",
+    "packaging",
+    "thumbnails",
+    "fact check",
+    "faceless channel",
+    "history"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

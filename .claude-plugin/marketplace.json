@@ -1,0 +1,22 @@
+{
+  "name": "sticksense",
+  "owner": {
+    "name": "StickSense"
+  },
+  "description": "StickSense tools for Claude Code: Script Gen (ideas to upload sheet) and Stick Animation Studio (voiceover to finished stick-figure video).",
+  "plugins": [
+    {
+      "name": "sticksense-script-gen",
+      "source": "./",
+      "description": "Ideas, packaging, scripts, fact checks, upload sheets and 48-hour reviews for long-form YouTube videos."
+    },
+    {
+      "name": "stick-animation-studio",
+      "source": {
+        "source": "github",
+        "repo": "daboadvertising/stick-animation-studio"
+      },
+      "description": "Voiceover to finished stick-figure video and thumbnails. Needed only for BUILD VIDEO."
+    }
+  ]
+}
