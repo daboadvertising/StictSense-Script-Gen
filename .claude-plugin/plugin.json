@@ -1,7 +1,7 @@
 {
   "name": "sticksense-script-gen",
-  "version": "1.0.0",
-  "description": "Long-form YouTube writer's room for faceless history channels: proven ideas, title and thumbnail packaging before any script, 10-15 minute retention-first scripts, fact checks, upload sheets, 48-hour reviews and repackaging. Builds the video with Stick Animation Studio.",
+  "version": "1.1.0",
+  "description": "Long-form YouTube writer's room for faceless history channels: proven ideas, title and thumbnail packaging before any script, 10-15 minute retention-first scripts, fact checks, upload sheets, 48-hour reviews and repackaging, and Story Diamond script screening. Builds the video with Stick Animation Studio.",
   "author": {
     "name": "StickSense"
   },
